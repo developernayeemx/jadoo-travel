@@ -2,7 +2,7 @@ import Navbar from './components/navbar/Navbar'
 
 const page = () => {
   return (
-    <div>
+    <div className="bg-[#FFFFFF] h-screen">
       <Navbar />
     </div>
   )
