@@ -88,7 +88,7 @@ const Navbar = () => {
 
     return (
         <>
-            <header className="relative z-50 w-full bg-white">
+            <header className="relative z-50 w-full">
                 <nav className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
                     {/* Logo */}
                     <a
